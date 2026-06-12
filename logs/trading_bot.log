@@ -1,0 +1,18 @@
+2026-06-12 18:42:15,802 - INFO - MARKET REQUEST | BTCUSDT BUY 0.001
+2026-06-12 18:42:16,570 - INFO - {'orderId': 15022687438, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa63abc43b91151e3257d4e', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781269936957}
+2026-06-12 18:42:46,718 - INFO - MARKET REQUEST | BTCUSDT SELL 0.001
+2026-06-12 18:42:47,770 - INFO - {'orderId': 15022715464, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ117c9f13167feba2985526', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781269968154}
+2026-06-12 18:43:06,161 - INFO - LIMIT REQUEST | BTCUSDT BUY 0.001 @ 90000.0
+2026-06-12 18:43:06,776 - ERROR - APIError(code=-4016): Limit price can't be higher than 66520.66.
+2026-06-12 18:43:06,776 - ERROR - APIError(code=-4016): Limit price can't be higher than 66520.66.
+2026-06-12 18:43:35,271 - INFO - LIMIT REQUEST | BTCUSDT SELL 0.001 @ 1500.0
+2026-06-12 18:43:36,005 - ERROR - APIError(code=-4024): Limit price can't be lower than 60236.56.
+2026-06-12 18:43:36,005 - ERROR - APIError(code=-4024): Limit price can't be lower than 60236.56.
+2026-06-12 19:13:56,167 - INFO - MARKET REQUEST | BTCUSDT BUY 60000.0
+2026-06-12 19:13:56,816 - ERROR - APIError(code=-4005): Quantity greater than max quantity.
+2026-06-12 19:14:52,244 - INFO - MARKET REQUEST | BTCUSDT BUY 50000.0
+2026-06-12 19:14:52,958 - ERROR - APIError(code=-4005): Quantity greater than max quantity.
+2026-06-12 19:15:06,824 - INFO - MARKET REQUEST | BTCUSDT BUY 5000.0
+2026-06-12 19:15:07,440 - ERROR - APIError(code=-4005): Quantity greater than max quantity.
+2026-06-12 19:15:54,524 - INFO - MARKET REQUEST | BTCUSDT BUY 0.001
+2026-06-12 19:15:55,212 - INFO - {'orderId': 15024575494, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3c1eb1017f94ae5d99d351', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1781271955641}
